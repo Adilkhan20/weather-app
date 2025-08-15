@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <div class="container">
+      <div class="weather-data">
+        <div class="inputbox">
+          <input type="text" placeholder=" enter a city name" />
+          <button class="button">
+            <img src="images/search.png" />
+          </button>
+        </div>
+        <div class="error">
+          <h1>Invalid city/country Name</h1>
+        </div>
+        <div class="content">
+          <img src="images/clouds.png" class="imagescondition" />
+          <h1 class="temp">33°C</h1>
+          <h2 class="city">New York</h2>
+        </div>
+      </div>
+      <div class="detail">
+        <div class="humidityimg">
+          <img src="images/humidity.png" />
+          <div class="texthumidity">
+            <h2 class="humidity">48%</h2>
+            <h4>humidity</h4>
+          </div>
+        </div>
+        <div class="windspeed">
+          <img src="images/wind.png" />
+          <div class="winddetail">
+            <h2 class="wind">10.29km/h</h2>
+            <h3>wind speed</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
